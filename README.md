@@ -2,7 +2,7 @@
 
 ## Team: **butterchicken**
 
-**Members:** Vaibhav Tiwari + Team
+**Members:** Vaibhav Tiwari, Abhinav Rajesh Jha, Devguru Tiwari
 
 ---
 
