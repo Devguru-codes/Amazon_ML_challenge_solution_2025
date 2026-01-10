@@ -17,7 +17,7 @@ Our team approached this challenge as a **learning-first, engineering-driven eff
 ## Our Result
 
 * **Rank:** 812
-* **Score:** 49.2194
+* **Score:** 49.2194 
 
 While this was not a top leaderboard finish, it represents our **best collective effort**, built entirely from scratch with disciplined experimentation and clean engineering practices.
 
@@ -86,7 +86,7 @@ README.md         # Project documentation
 ---
 
 ## Key Learnings
-
+* How Clip works.
 * Multimodal systems fail silently without strict data validation
 * Ensemble methods consistently outperform single models
 * Hyperparameter optimization matters more than model complexity
